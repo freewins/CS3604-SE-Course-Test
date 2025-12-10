@@ -4,7 +4,7 @@
   "url": "${12306_URL}",
   "actions": [
     {
-      "action": "首页点击“登录”",
+      "action": "首页点击“登录”链接",
       "expectedResult": "跳转至登录界面"
     },
     {

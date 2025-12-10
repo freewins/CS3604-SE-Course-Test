@@ -4,16 +4,16 @@
   "url": "${12306_URL}",
   "actions": [
     {
-      "action": "在车次列表页，展开“席别”筛选",
-      "expectedResult": ""
+      "action":"在车票一栏选择“单程票”",
+      "expectedResult":""
     },
     {
-      "action": "仅勾选软卧",
-      "expectedResult": ""
+      "action":"点击查询",
+      "expectedResult":""
     },
     {
-      "action": "观察列表刷新",
-      "expectedResult": "仅显示包含软卧的车次"
+      "action": "勾选车次席别中的“二等座”",
+      "expectedResult": ""
     }
   ],
   "createdAt": "2025-12-04T00:00:00.000Z",
